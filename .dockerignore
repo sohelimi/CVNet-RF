@@ -1,0 +1,22 @@
+# Dataset
+*.hdf5
+*.h5
+
+# Large checkpoints (downloaded from HuggingFace at runtime)
+outputs/checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+webapp/frontend/dist/
+webapp/frontend/node_modules/
+
+# Misc
+.DS_Store
+.git/
+.claude/
+*.log
